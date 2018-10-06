@@ -3,6 +3,16 @@ Each tower requires a controller, this controller is responsible for communicati
 
 Step 1: Install Raspbian to a micro SD card
 
+Install Raspbian as per the Raspberry Pi documentation ([here](https://www.raspberrypi.org/documentation/installation/installing-images/))
+
+When you start your Raspberry Pi for the first time, the Welcome to Raspberry Pi application will pop up and guide you through the initial setup.
+* Click Next to start the setup.
+* Set your Country, Language, and Timezone, then click Next again.
+* Enter a new password for your Raspberry Pi and click Next.
+* Skip the connect to WiFi network stage, we will be hard wiring the Towers to the network.
+* Skip the Raspbian update stage
+* Select Reboot
+
 Step 2: Initialise Raspbian
 
 Step 3: Configure Network Settings
