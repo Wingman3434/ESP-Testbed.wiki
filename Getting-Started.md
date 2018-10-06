@@ -2,7 +2,6 @@
 Each tower requires a controller, this controller is responsible for communicating with and programming the attached ESP-01 modules. Our design is suited for and tested with a Raspberry Pi 3 Model B+.
 
 Step 1: Install Raspbian to a micro SD card
-
 Install Raspbian as per the Raspberry Pi documentation ([here](https://www.raspberrypi.org/documentation/installation/installing-images/))
 
 When you start your Raspberry Pi for the first time, the Welcome to Raspberry Pi application will pop up and guide you through the initial setup.
@@ -14,6 +13,11 @@ When you start your Raspberry Pi for the first time, the Welcome to Raspberry Pi
 * Select Reboot
 
 Step 2: Initialise Raspbian
+It's vital to configure the correct System and Interface settings if this step isn't followed correctly the Pi script won't function correctly
+
+Under Menu -> Preferences select the Raspberry Pi Configuration settings
+* Change the Hostname to something unique. In our prototype environment, we used the relevant tower number ie. "Tower1", "Tower2"
+* 
 
 Step 3: Configure Network Settings
 
