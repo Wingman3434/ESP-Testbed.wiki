@@ -19,6 +19,7 @@ Under Menu -> Preferences select the Raspberry Pi Configuration settings
 In System, change the following settings:
 * Change the Hostname to something unique. In our prototype environment, we used the relevant tower number ie. "Tower1", "Tower2"
 * Resolution: 1920 x 1080 (Helpful for VNC Debugging)
+
 In Interfaces, change the following settings:
 * - SSH: Enable (For Debugging)
 * - VNC: Enable (For Debugging)
