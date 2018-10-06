@@ -1,7 +1,7 @@
 ### Configuring a Tower Controller
 Each tower requires a controller, this controller is responsible for communicating with and programming the attached ESP-01 modules. Our design is suited for and tested with a Raspberry Pi 3 Model B+.
 
-Step 1: Install Raspbian to a micro SD card as per the Raspberry Pi documentation ([here](https://www.raspberrypi.org/documentation/installation/installing-images/))
+**Step 1:** Install Raspbian to a micro SD card as per the Raspberry Pi documentation ([here](https://www.raspberrypi.org/documentation/installation/installing-images/))
 
 When you start your Raspberry Pi for the first time, the Welcome to Raspberry Pi application will pop up and guide you through the initial setup.
 * Click Next to start the setup.
@@ -11,7 +11,7 @@ When you start your Raspberry Pi for the first time, the Welcome to Raspberry Pi
 * Skip the Raspbian update stage
 * Select Reboot
 
-Step 2: It's vital to configure the correct System and Interface settings if this step isn't followed correctly the Pi script won't function correctly. Under Menu -> Preferences select the Raspberry Pi Configuration settings.
+**Step 2:** It's vital to configure the correct System and Interface settings if this step isn't followed correctly the Pi script won't function correctly. Under Menu -> Preferences select the Raspberry Pi Configuration settings.
 
 In System, change the following settings:
 * Change the Hostname to something unique. In our prototype environment, we used the relevant tower number ie. "Tower1", "Tower2"
@@ -25,7 +25,7 @@ In Interfaces, change the following settings:
 
 Reboot the Raspberry Pi
 
-Step 3: Configure Network Settings. As the ESP-01 modules can be used for Wifi testing it is recommended that the Towers are hardwired to the Managment network. In our prototype system, each device in the network is set with a static IP, this helps with debugging. Because the towers are configured to connect to a static IP it's important to configure the management pc with a static IP address. The default configuration of the Pis is to connect to 192.168.0.100.
+**Step 3:** Configure Network Settings. As the ESP-01 modules can be used for Wifi testing it is recommended that the Towers are hardwired to the Managment network. In our prototype system, each device in the network is set with a static IP, this helps with debugging. Because the towers are configured to connect to a static IP it's important to configure the management pc with a static IP address. The default configuration of the Pis is to connect to 192.168.0.100.
 
 * Network Address: 192.168.0.0/24
 * Management PC IP: 192.168.0.100
@@ -35,9 +35,9 @@ Step 3: Configure Network Settings. As the ESP-01 modules can be used for Wifi t
 * Tower4: 192.168.0.104
 * Tower5: 192.168.0.105
 
-Step 5: Install Python dependencies. Required for the Tower script to run correctly.
+**Step 4:** Install Python dependencies. Required for the Tower script to run correctly.
 
 * Open the Terminal
 * Run: pip install pyserial
 
-Step 6: Git Clone ESP-Testbed
+**Step 6:** Git Clone ESP-Testbed
