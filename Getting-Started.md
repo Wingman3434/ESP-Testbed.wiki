@@ -18,10 +18,10 @@ It's vital to configure the correct System and Interface settings if this step i
 Under Menu -> Preferences select the Raspberry Pi Configuration settings
 * In System, change the Hostname to something unique. In our prototype environment, we used the relevant tower number ie. "Tower1", "Tower2"
 * In Interfaces, change the following settings:
-- SSH: Enable (For Debugging)
-- VNC: Enable (For Debugging)
-- Serial Port: Enable (IMPORTANT)
-- Serial Console: Disable (IMPORTANT)
+** SSH: Enable (For Debugging)
+** VNC: Enable (For Debugging)
+** Serial Port: Enable (IMPORTANT)
+** Serial Console: Disable (IMPORTANT)
 
 Reboot the Raspberry Pi
 
