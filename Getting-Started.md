@@ -16,8 +16,13 @@ Step 2: Initialise Raspbian
 It's vital to configure the correct System and Interface settings if this step isn't followed correctly the Pi script won't function correctly
 
 Under Menu -> Preferences select the Raspberry Pi Configuration settings
-* Change the Hostname to something unique. In our prototype environment, we used the relevant tower number ie. "Tower1", "Tower2"
-* 
+* In System, change the Hostname to something unique. In our prototype environment, we used the relevant tower number ie. "Tower1", "Tower2"
+* In Interfaces, change the following settings:
+* - SSH: Enable **For Debugging**
+* - VNC: Enable **For Debugging**
+* - Serial Port: Enable **IMPORTANT**
+* - Serial Console: Disable **IMPORTANT**
+Reboot the Raspberry Pi
 
 Step 3: Configure Network Settings
 
