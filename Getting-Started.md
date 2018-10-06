@@ -20,15 +20,15 @@ In System, change the following settings:
 * Resolution: 1920 x 1080 (Helpful for VNC Debugging)
 
 In Interfaces, change the following settings:
-* - SSH: Enable (For Debugging)
-* - VNC: Enable (For Debugging)
-* - Serial Port: Enable (IMPORTANT)
-* - Serial Console: Disable (IMPORTANT)
+* SSH: Enable (For Debugging)
+* VNC: Enable (For Debugging)
+* Serial Port: Enable (IMPORTANT)
+* Serial Console: Disable (IMPORTANT)
 
 Reboot the Raspberry Pi
 
 Step 3: Configure Network Settings
-
+As the ESP-01 modules can be used for Wifi testing it is recommended that the Towers are hardwired to the Managment network. 
 Step 4: Edit the Raspberry Pi Configurator
 
 Step 5: Install Python dependencies
