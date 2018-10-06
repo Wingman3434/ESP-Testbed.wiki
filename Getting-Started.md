@@ -40,4 +40,4 @@ Reboot the Raspberry Pi
 * Open the Terminal
 * Run: pip install pyserial
 
-**Step 6:** Git Clone ESP-Testbed
+**Step 5:** Git Clone ESP-Testbed
