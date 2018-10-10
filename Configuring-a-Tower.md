@@ -52,4 +52,5 @@ Reboot the Raspberry Pi
 * Run: `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`
 * Above the line starting with @xscreensaver
 * Add `@xterm -e /usr/bin/python /home/pi/ESP-Testbed/Tower/Pi_Client.py 192.168.0.100` 
+
 ![Autostart Configuration](https://i.imgur.com/BEybIpP.jpg)
