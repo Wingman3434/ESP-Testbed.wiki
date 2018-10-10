@@ -35,20 +35,20 @@ Reboot the Raspberry Pi
 * Tower4: 192.168.0.104
 * Tower5: 192.168.0.105
 
+**The following steps will be run from a command line terminal or a SSH session**
+
 **Step 4:** Install Python dependencies. Required for the Tower script to run correctly.
 
-* Open the Terminal or SSH into the Pi
 * Run: `pip install pyserial`
+* Run: 'sudo apt-get install xterm'
 * Run: `git clone https://github.com/espressif/esptool.git`
 
-**Step 5:** Git Clone ESP-Testbed
+**Step 5:** Git Clone the ESP-Testbed repository 
 
-* Open the Terminal or SSH into the Pi
 * Run: `git clone https://github.com/Wingman3434/ESP-Testbed.git`
 
 **Step 6:** Set Pi_Client.py to run at startup
 
-* Open the Terminal or SSH into the Pi
 * Run: `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`
 * Above the line starting with @xscreensaver
 * Add `@xterm -e /usr/bin/python /home/pi/ESP-Testbed/Tower/Pi_Client.py 192.168.0.100` 
