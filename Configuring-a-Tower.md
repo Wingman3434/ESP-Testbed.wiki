@@ -23,6 +23,8 @@ In Interfaces, change the following settings:
 * Serial Port: Enable (IMPORTANT)
 * Serial Console: Disable (IMPORTANT)
 
+![Interface Settings](https://i.imgur.com/FU8luPv.jpg)
+
 Reboot the Raspberry Pi
 
 **Step 3:** Configure Network Settings. As the ESP-01 modules can be used for Wifi testing it is recommended that the Towers are hardwired to the Managment network. In our prototype system, each device in the network is set with a static IP, this helps with debugging. Because the towers are configured to connect to a static IP it's important to configure the management pc with a static IP address. The default configuration of the Pis is to connect to 192.168.0.100.
