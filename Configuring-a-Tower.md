@@ -56,3 +56,7 @@ Reboot the Raspberry Pi
 * Add `@xterm -e /usr/bin/python /home/pi/ESP-Testbed/Tower/Pi_Client.py 192.168.0.100` 
 
 ![Autostart Configuration](https://i.imgur.com/BEybIpP.jpg)
+
+**Step 7:** Reboot the Raspberry Pi
+
+* If in SSH run: `sudo reboot now`
