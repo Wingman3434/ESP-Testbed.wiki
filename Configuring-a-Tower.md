@@ -42,7 +42,7 @@ Reboot the Raspberry Pi
 **Step 4:** Install Python dependencies. Required for the Tower script to run correctly.
 
 * Run: `pip install pyserial`
-* Run: 'sudo apt-get install xterm'
+* Run: `sudo apt-get install xterm`
 * Run: `git clone https://github.com/espressif/esptool.git`
 
 **Step 5:** Git Clone the ESP-Testbed repository 
