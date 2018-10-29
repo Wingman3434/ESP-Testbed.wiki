@@ -42,12 +42,16 @@ Reboot the Raspberry Pi
 **Step 4:** Install Python dependencies. Required for the Tower script to run correctly.
 
 * Run: `pip install pyserial`
+* PySerial is required to read and write serial data to the ESPs
 * Run: `sudo apt-get install xterm`
+* Xterm is required to start the application at bootup
 * Run: `git clone https://github.com/espressif/esptool.git`
+* esptool is required to flash the ESPs
 
 **Step 5:** Git Clone the ESP-Testbed repository 
 
 * Run: `git clone https://github.com/Wingman3434/ESP-Testbed.git`
+* This clones the latest tower and MGMT scripts
 
 **Step 6:** Set Pi_Client.py to run at startup
 
